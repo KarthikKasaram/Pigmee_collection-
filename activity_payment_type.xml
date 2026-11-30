@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.PaymentTypeActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/blue"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Select Payment Type"
+        app:titleTextColor="@color/white" />
+
+    <LinearLayout
+        app:layout_constraintTop_toBottomOf="@id/toolBar"
+        android:layout_margin="20dp"
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/pigmy_payment"
+            android:layout_marginBottom="20dp"
+            android:layout_width="match_parent"
+            android:backgroundTint="@color/blue"
+            android:fontFamily="@font/montserrat_bold"
+            android:text="Pygmy Payment"
+            app:cornerRadius="5dp"
+            android:layout_height="60dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/loan_payment"
+            android:layout_marginBottom="20dp"
+            android:layout_width="match_parent"
+            android:backgroundTint="@color/blue"
+            android:fontFamily="@font/montserrat_bold"
+            android:text="Loan Payment"
+            app:cornerRadius="5dp"
+            android:layout_height="60dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

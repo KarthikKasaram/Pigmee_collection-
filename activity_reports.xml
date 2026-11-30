@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.ReportsActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/blue"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Reports"
+        app:titleTextColor="@color/white" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAllReports"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="20dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="Check All Reports"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintTop_toBottomOf="@id/toolBar" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDuplicateReports"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="20dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="Duplicate Reports"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintTop_toBottomOf="@id/btnAllReports" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCommittedReports"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="20dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="PYGMY Total Reports"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintTop_toBottomOf="@id/btnDuplicateReports" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLoanReports"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="20dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="LOAN Collection Reports"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintTop_toBottomOf="@id/btnCommittedReports" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAccountReports"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="20dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="Account Reports"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintTop_toBottomOf="@id/btnLoanReports" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDailyReports"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="20dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="Daily Summary Reports"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintTop_toBottomOf="@id/btnAccountReports" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
